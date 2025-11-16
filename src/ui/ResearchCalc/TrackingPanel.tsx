@@ -194,7 +194,7 @@ const TrackingPanel = React.memo(({data, onChange}: {
         <TrackingDialog open={isTrackingDialogOpen} data={data}
             onClose={onTrackingDialogClose} onStart={onStartTracking}/>
         <ConfirmDialog open={isConfirmDialogOpen} onClose={onConfirmDialogClose}
-            onOk={onEndTracking} okLabel={t('ok')} message={t('confirm abort')}/>
+            onOk={onEndTracking} okLabel={t('abort tracking')} message={t('confirm abort')}/>
         <MessageDialog open={isDetailDialogOpen} onClose={onDetailDialogClose}
             message={
                 <StyledDetailContent>
